@@ -1,7 +1,7 @@
 ## IRI
 http://www.w3.org/ns/sosa/Platform
 
-## [Definition](https://www.w3.org/TR/vocab-ssn/#SOSAPlatform)
+## Definition
 
 A Platform is an entity that hosts other entities, particularly Sensors, Actuators, Samplers, and other Platforms.
 
