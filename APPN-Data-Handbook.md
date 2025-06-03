@@ -6,6 +6,7 @@ This wiki brings together documentation on the following topics:
 
 1. [[Data principles]]
 1. [[Domain model]]
+1. [[Data classes]]
 1. [[Data and metadata standards]]
 1. [[Data collection and packaging pipelines]]
 1. [[Software ecosystem]]
