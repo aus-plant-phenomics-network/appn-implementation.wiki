@@ -5,5 +5,5 @@
 ## SOSA classes
 MIAPPE does not include any representation for Sensors and sensor Platforms. APPN is adopting the relevant classes from SSN/SOSA:
 
-- [[Sensor]] (SOSA class - http://www.w3.org/ns/sosa/Platform)
+- [[Sensor]] (SOSA class - http://www.w3.org/ns/sosa/Sensor)
 - [[Platform]] (SOSA class - http://www.w3.org/ns/sosa/Platform)
