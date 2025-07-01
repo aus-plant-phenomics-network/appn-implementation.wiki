@@ -1,7 +1,8 @@
 ## IRI
-- http://purl.org/ppeo/PPEO.owl#observation_unit
 - http://www.w3.org/ns/sosa/Platform
 
 ## Definition
 
-Observation units are objects that are subject to instances of observation and measurement. An observation unit comprises one or more plants, and/or their environment. There can be pure environment observation units with no plants. (Synonym: Experimental unit)
+A Platform is an entity that hosts other entities, particularly Sensors, Actuators, Samplers, and other Platforms.
+
+Example: A post, buoy, vehicle, ship, aircraft, satellite, cell-phone, human or animal may act as Platforms for (technical or biological) [Sensors](Sensor) or Actuators.
