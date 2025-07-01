@@ -1,6 +1,6 @@
 ## IRI
-http://purl.org/ppeo/PPEO.owl#observation_unit
-http://www.w3.org/ns/sosa/Platform
+- http://purl.org/ppeo/PPEO.owl#observation_unit
+- http://www.w3.org/ns/sosa/Platform
 
 ## Definition
 
