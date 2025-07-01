@@ -2,7 +2,7 @@ See the pages for each class for definitions, interrelationships and APPN public
 
 ## schema.org base classes
 
-- [MediaObject](Datafile) as [[Datafile]]
+- [MediaObject](File) as [[File]]
 - [[Dataset]]
 - [[Organization]]
 - [[Person]]
@@ -10,12 +10,12 @@ See the pages for each class for definitions, interrelationships and APPN public
 
 ## RO-Crate alias
 
-- [[Datafile]]
+- [[File]]
 
 ## MIAPPE classes
 MIAPPE classes are preferred where these are present and well-defined.
 
-- [DataFile](Datafile) as [[Datafile]]
+- [DataFile](File) as [[File]]
 - [Institution]() as [[Organization]]
 - [[Investigation]]
 - [[Method]]
