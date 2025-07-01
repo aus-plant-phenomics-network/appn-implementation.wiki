@@ -10,6 +10,8 @@ For the first, APPN will adopt a conceptual framework for plant phenotyping data
 
 For the second, APPN will adopt international best practices for gathering domain-compliant data and digital assets from each study, representing each part with human- and machine-readable metadata, and delivering the results as a FAIR data package. Benefits from this will include the ability for any APPN node or user to open any APPN data package    and understand and correctly handle all the data that were collected as part of a study, and a significantly increased possibility that international users and users from other research domains will also be able to understand these data for their own use. See: [Data and Metadata Standards](bookmark://_Data_and_metadata). 
 
+See [[Data classes]] for a list of data classes used by APPN.
+
 ## MIAPPE 
 
 The [Minimum Information About a Plant Phenotyping Experiment](https://www.miappe.org/) (MIAPPE) model is the product of collaborative standards development from multiple groups around the world working with plant phenotyping data. It is described as follows: 
@@ -23,6 +25,16 @@ Figure 1: Partial overview of MIAPPE classes and relationships
 As with other Minimum Information models, MIAPPE does not provide a complete and authoritative structure for handling all data relevant to its domain. Rather, it maps out the main concepts that need to be agreed by practitioners to ensure that the most significant aspects of any plant phenotyping experiment can be communicated in a way that other practitioners will be able to understand. 
 
 The heart of MIAPPE is a set of classes (represented by blue circles in Fig. 1 in Papoutsoglou et al. 2020, [Enabling reusability of plant phenomic datasets with MIAPPE 1.1](https://doi.org/10.1111/nph.16544)). Each class represents a set of identifiable objects or concepts that share a common definition. Practitioners should readily recognise examples of many of these classes in the data they collect. They should also be able to recognise when two or more examples should be considered to be references to the “same” thing. Each distinct instance of each of these classes is something which we can describe and to which we can attach an identifier as a label so we can refer to it and retrieve the appropriate description.  Instances of these classes can be linked using standard relationships represented by MIAPPE properties. Indeed, relationship properties are an important part of the metadata that describes each instance. For example, the Observation Units for a Study are normally plants each of which has a genotype identified as its Biological Material. 
+
+## Other ontologies
+
+MIAPPE (and PPEO) lack several classes that are necessary for documenting a plant phenotyping study. The following ontologies will be used to provide these classes in forms that are expected to be widely reusable. In many cases, multiple ontologies offer different classes for the same or closely similar concepts. In such cases, APPN will seek to model metadata to assert multiple class relationships via derived classes.
+
+* [schema.org](https://schema.org/docs/full.html) 
+* [PROV-O](https://www.w3.org/TR/prov-o/)
+* [SOSA](https://www.w3.org/TR/vocab-ssn/)
+* [Units Ontology](https://doi.org/10.1093/database/bas033)
+* [Software Ontology](10.1186/2041-1480-5-25)
 
 ## RO-Crate
 
