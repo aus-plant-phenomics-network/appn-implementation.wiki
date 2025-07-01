@@ -8,6 +8,10 @@ See the pages for each class for definitions, interrelationships and APPN public
 - [[Person]]
 - [[SoftwareApplication]]
 
+## RO-Crate alias
+
+- [[Datafile]]
+
 ## MIAPPE classes
 MIAPPE classes are preferred where these are present and well-defined.
 
