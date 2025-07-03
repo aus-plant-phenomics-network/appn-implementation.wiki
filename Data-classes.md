@@ -44,7 +44,7 @@ MIAPPE does not include any representation for Sensors and sensor Platforms. APP
 ## PROV-O classes
 PROV-O is well-defined and provides generalised concepts important to modelling data values.
 
-- [Activity]() as [[Method]]
+- [[Activity]]
 - [[Agent]]
 - [Entity](Result) as [[Result]]
 
