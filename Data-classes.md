@@ -30,7 +30,7 @@ MIAPPE classes are preferred where these are present and well-defined.
 ## SOSA classes
 MIAPPE does not include any representation for Sensors and sensor Platforms. APPN is adopting these and other relevant classes from SSN/SOSA:
 
-- [[Deployment]] (SOSA class - http://www.w3.org/ns/sosa/Sensor)
+- [[Deployment]] (SSN class - http://www.w3.org/ns/ssn/Deployment)
 - [FeatureOfInterest](ObservationUnit) (SOSA class - http://www.w3.org/ns/sosa/FeatureOfInterest) as [[ObservationUnit]]
 - [[Observation]] (SOSA class - http://www.w3.org/ns/sosa/Observation)
 - [ObservableProperty](ObservedVariable) (SOSA class - http://www.w3.org/ns/sosa/ObservableProperty) as [[ObservedVariable]]
