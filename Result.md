@@ -1,6 +1,6 @@
 ## IRI
 - http://www.w3.org/ns/sosa/Result
-- https://www.w3.org/TR/prov-o/#Entity
+- https://www.w3.org/ns/prov#Entity
 
 ## Definition
 
