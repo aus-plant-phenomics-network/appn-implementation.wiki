@@ -66,28 +66,35 @@ The final bullet means that in the second bulleted folder structure above, many 
 
 In `Studies > Study A` and in `Sensor1 > Study A`:
 
-`config:`
-    `- study:`
-        `- id: https://ld.plantphenotyping.org.au/uq/study/ozbarley_winter_2025`
+```
+config:
+    - study:
+        - id: https://ld.plantphenotyping.org.au/uq/study/ozbarley_winter_2025
+```
 
 In `Sensor 1`:
 
-`config:`
-    `- sensor:`
-        `- id: https://ld.plantphenotyping.org.au/uq/sensor/gobi_0001`
+```
+config:
+    - sensor:
+        - id: https://ld.plantphenotyping.org.au/uq/sensor/gobi_0001
+```
 
 In `Sensor 2`:
 
-`config:`
-    `- sensor:`
-        `- id: https://ld.plantphenotyping.org.au/uq/sensor/weather_station_6`
+```
+config:
+    - sensor:
+        - id: https://ld.plantphenotyping.org.au/uq/sensor/weather_station_6
+```
 
-In _Sensor 2 > Level0_raw > Date1_ and `Sensor 2 > Level1_proc > Date1`:
+In `Sensor 2 > Level0_raw > Date1` and `Sensor 2 > Level1_proc > Date1`:
 
-`config:`
-    `- startTime: "2025-07-03T00:00:00+10:00"`
-    `- endTime: "2025-07-03T23:59:59+10:00"`
-
+```
+config:
+    - startTime: "2025-07-03T00:00:00+10:00"
+    - endTime: "2025-07-03T23:59:59+10:00"
+```
 That way, we can walk the folder hierarchy for any file and collect all the metadata elements that need to be inferred for that file. For example, for all files in `Sensor 1 > Study A`, we can infer:
 
 `config:`
