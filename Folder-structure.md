@@ -97,8 +97,10 @@ config:
 ```
 That way, we can walk the folder hierarchy for any file and collect all the metadata elements that need to be inferred for that file. For example, for all files in `Sensor 1 > Study A`, we can infer:
 
-`config:`
-    `- study:`
-        `- id: https://ld.plantphenotyping.org.au/uq/study/ozbarley_winter_2025`
-    `- sensor:`
-        `- id: https://ld.plantphenotyping.org.au/uq/sensor/gobi_0001`
+```
+config:
+    - study:
+        - id: https://ld.plantphenotyping.org.au/uq/study/ozbarley_winter_2025
+    - sensor:
+        - id: https://ld.plantphenotyping.org.au/uq/sensor/gobi_0001
+```
