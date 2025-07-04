@@ -16,6 +16,7 @@ See the pages for each class for definitions, interrelationships and APPN public
 MIAPPE classes are preferred where these are present and well-defined.
 
 - [DataFile](File) as [[File]]
+- [[GrowthFacility]]
 - [Institution]() as [[Organization]]
 - [[Investigation]]
 - [[Method]]
