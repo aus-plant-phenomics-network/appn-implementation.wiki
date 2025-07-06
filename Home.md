@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The [https://plantphenotyping.org.au](Australian Plant Phenomics Network) (APPN) is transitioning to become a [FAIR](https://ardc.edu.au/resource/fair-data/) digital research infrastructure with modern data engineering practices applied to all data collection and management activity. The goal is to ensure that all APPN images and measurements are fully described through rich structured metadata and that all data can be reliably interpreted both by human users and software applications. 
+The [Australian Plant Phenomics Network](https://plantphenotyping.org.au) (APPN) is transitioning to become a [FAIR](https://ardc.edu.au/resource/fair-data/) digital research infrastructure with modern data engineering practices applied to all data collection and management activity. The goal is to ensure that all APPN images and measurements are fully described through rich structured metadata and that all data can be reliably interpreted both by human users and software applications. 
 
 This wiki brings together documentation on the following topics: 
 
