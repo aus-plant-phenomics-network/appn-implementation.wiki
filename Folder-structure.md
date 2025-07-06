@@ -20,7 +20,7 @@ Given the central data team's focus on delivering a data package that meets the 
 
 This would mean that any future user will immediately see the raw/processed/trait division and be able to orient themselves to their own interests.
 
-However, this may be a dreadful way for a node to handle the management of data during the execution of the study. Data from different sensors may feed into computers that process just that part of the study. In such a case, the everything is likely to be organised by sensor or platform. A side-benefit may then be that write-access to the folder can easily be restricted to the systems and tools that are collecting this type of data. That may allow for real optimisation, especially for high-bandwidth data. That will lead to something like the following, with the various root folders possibly on completely different file systems (bold text explained below).
+However, this may be a dreadful way for a node to handle the management of data during the execution of the study. Data from different sensors may feed into computers that process just that part of the study. In such a case, the data on each computer may be organised by sensor or platform. A side-benefit may then be that write-access to the folder can easily be restricted to the systems and tools that are collecting this type of data. That may allow for real optimisation, especially for high-bandwidth data. That will lead to something like the following, with the various root folders possibly on completely different file systems (bold text explained below).
 
 * Studies
   * **Study A**
