@@ -40,4 +40,11 @@ MIAPPE (and PPEO) lack several classes that are necessary for documenting a plan
 
 RO-Crate is a general packaging model for data assets. It relies on JSON-LD metadata to document and describe these assets, with schema.org classes as the core of its class model. 
 
-APPN is adopted RO-Crate as its metadata serialisation format and will build on the schema.org class hierarchy to represent the data classes required to represent MIAPPE and other elements not properly addressed in MIAPPE. 
+APPN is adopted RO-Crate as its metadata serialisation format and will build on the schema.org class hierarchy to represent the data classes required to represent MIAPPE and other elements not properly addressed in MIAPPE.
+
+## Documents
+- [Linked Data Patterns](https://patterns.dataincubator.org/book/) - design patterns for linked data
+- [MIAPPE Checklist Data Model](https://github.com/MIAPPE/MIAPPE/blob/master/MIAPPE_Checklist_Data_Model.xlsx) - Excel overview of MIAPPE classes and properties
+- [Plant Phenotyping Experiment Ontology (PPEO)](https://agroportal.lirmm.fr/ontologies/PPEO) - OWL representation
+- [PROV-O: The PROV Ontology - W3C Recommendation](https://www.w3.org/TR/prov-o/)
+- [Semantic Sensor Network Ontology - W3C Editor's Draft](https://w3c.github.io/sdw-sosa-ssn/ssn/) - includes draft SOSA-PROV alignments
