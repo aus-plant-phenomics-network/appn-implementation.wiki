@@ -1,6 +1,7 @@
 ## IRI
 - http://purl.org/ppeo/PPEO.owl#method
 - http://www.w3.org/ns/sosa/Procedure
+- http://www.w3.org/ns/prov#Plan
 
 ## Definition
 
