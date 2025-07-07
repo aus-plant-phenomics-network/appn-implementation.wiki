@@ -58,7 +58,7 @@ I think we have to allow this kind of flexibility, but we can make some recommen
 
 * Any folder containing primary sensor readings or images _should_ have the name "Level0_raw" (case-insensitive, so "level0_raw", "LEVEL0_Raw", etc. are valid)
 * Any folder containing cleaned, normalised sensor readings or images _should_ have the name "Level1_proc"
-* Any folder containing derived plant (and environmental) trait data _should_ have the name "Level2_proc"
+* Any folder containing derived plant (and environmental) trait data _should_ have the name "Level2_trait"
 * Any folder containing other intermediate data products _may_ be given any appopriate name and will not be interpreted in final data packaging steps - we aim to document the tools used to get from level 0 to level 1 and level 1 to level 2 in such a way that only these levels need to be retained
 * Each folder that brings together the data for a particular study or from a particular platform/sensor (or associated with some other common element like growth facility, variety, etc.) _should_ contain a simple metadata file called (off the top of my head) "config_metadata.json" or "config_metadata.yaml" (case insensitive) that identifies the common elements in a way that assists data and metadata integration (basically using the id or a documented label for each study, sensor, etc.)
 
