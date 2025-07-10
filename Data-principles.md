@@ -23,3 +23,9 @@ APPN aims to deliver nationally significant data collections to support crop res
 Data collected by APPN facilities may require limitations on access, whether owing to commercial considerations, pending research publication or other sensivities. When feasible, such restrictions should be handled as time-limited embargoes, but some data may never be widely shared.  
 
 Despite these restrictions, APPN will seek to apply the FAIR principles and data engineering principles to every dataset to maximise the value to all users with relevant permissions.
+
+## Unified graph
+
+APPN aims to support rich interoperability and integration across all data from all APPN studies and with plant phenotyping data collected elsewhere and data from other earth science and life science domains that overlap with crop science. 
+
+This is achieved by a set of consistent approaches to deliver [linked data](Linked data).
