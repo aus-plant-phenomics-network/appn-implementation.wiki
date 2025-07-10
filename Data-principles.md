@@ -28,4 +28,4 @@ Despite these restrictions, APPN will seek to apply the FAIR principles and data
 
 APPN aims to support rich interoperability and integration across all data from all APPN studies and with plant phenotyping data collected elsewhere and data from other earth science and life science domains that overlap with crop science. 
 
-This is achieved by a set of consistent approaches to deliver [linked data](Linked data).
+This is achieved by a set of consistent approaches to deliver [linked data](Linked-data).
