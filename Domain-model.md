@@ -43,6 +43,9 @@ RO-Crate is a general packaging model for data assets. It relies on JSON-LD meta
 APPN is adopted RO-Crate as its metadata serialisation format and will build on the schema.org class hierarchy to represent the data classes required to represent MIAPPE and other elements not properly addressed in MIAPPE.
 
 ## Documents
+
+The following specification documents are relevant and will guide implementation.
+
 - [Linked Data Patterns](https://patterns.dataincubator.org/book/) - design patterns for linked data
 - [MIAPPE Checklist Data Model](https://github.com/MIAPPE/MIAPPE/blob/master/MIAPPE_Checklist_Data_Model.xlsx) - Excel overview of MIAPPE classes and properties
 - [Plant Phenotyping Experiment Ontology (PPEO)](https://agroportal.lirmm.fr/ontologies/PPEO) - OWL representation
