@@ -5,10 +5,10 @@ The basic model involves labeling data subfolders according to the following con
 ## T0 folders
 Any folder with a name beginning "T0_" or "t0_" contains primary/raw data assets collected as part of the study. These are the foundational assets for all derived products. In principle, with sufficiently good documentation, all other components of the study dataset could be reconstructed from these T0 assets. T0 datasets are often highly heterogeneous. By default, a study data package is expected to contain a single T0 folder named "T0_raw" (case-insensitive) with subfolders if further organisation is required. However, it is permissible to include multiple T0 folders if this simplifies logistics. In such a case, each folder should have an appropriate name beginning "T0_" (case_insensitive). If there is a logical sequence to the T0 datasets (for example consecutive UAV flight datasets), it is recommended that the chosen names are planned so the folders sort alphabetically in the expected order, e.g. "T0_2025-11-01_Gobi-flight-1", "T0_2025-11-08_Gobi-flight-2", etc. or "t0_a_soil_data", "t0_b_weather_data", "t0_c_uav_data", "t0_d_biomass_data".
 
-## T1 folders
+## T2 folders
 Any folder with a name beginning "T2_" or "t2_" contains the plant trait data (including environmental aspects) derived from the primary/raw data assets to address the research questions for the study. T2 datasets normally include tabular data products. By default a study package is expected to contain a single T2 folder named "T2_traits" (case-insensitive), but multiple T2 folders can be included, following similar guidelines to those provided above for T0. For purely environmental datasets (no plant traits), "T2_traits" may be an inappropriate name, so an alternative such as "T2_weather" can be adopted.
 
-## T2 folders
+## T1 folders
 Any folder with a name beginning "T1_" or "t1_" contains intermediate products that were generated from T0 data on the way to delivering T2 data. T1 data should normally only be retained if 1) it is expensive to regenerate and/or 2) it is likely to be referenced and used directly by future users (e.g. to support presentation of T2 data or for training machine learning models). By default a study package is expected to contain at most a single T1 folder named "T1_proc" (case-insensitive), but multiple T1 folders can be included, following similar guidelines to those provided above for T0.
 
 ## TX folders
