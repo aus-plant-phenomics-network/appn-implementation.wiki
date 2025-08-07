@@ -26,7 +26,7 @@ As with other Minimum Information models, MIAPPE does not provide a complete and
 
 The heart of MIAPPE is a set of classes (represented by blue circles in Fig. 1 in Papoutsoglou et al. 2020, [Enabling reusability of plant phenomic datasets with MIAPPE 1.1](https://doi.org/10.1111/nph.16544)). Each class represents a set of identifiable objects or concepts that share a common definition. Practitioners should readily recognise examples of many of these classes in the data they collect. They should also be able to recognise when two or more examples should be considered to be references to the “same” thing. Each distinct instance of each of these classes is something which we can describe and to which we can attach an identifier as a label so we can refer to it and retrieve the appropriate description.  Instances of these classes can be linked using standard relationships represented by MIAPPE properties. Indeed, relationship properties are an important part of the metadata that describes each instance. For example, the Observation Units for a Study are normally plants each of which has a genotype identified as its Biological Material. 
 
-The APPN team developed [a set of implementation questions](github.com/aus-plant-phenomics-network/appn-implementation/wiki/MIAPPE_Hierarchy_v.0.3.docx) around use of MIAPPE to represent FAIR and reusable data assets.
+The APPN team developed [a set of implementation questions](MIAPPE_Hierarchy_v.0.3.docx) around use of MIAPPE to represent FAIR and reusable data assets.
 
 ## Other ontologies
 
