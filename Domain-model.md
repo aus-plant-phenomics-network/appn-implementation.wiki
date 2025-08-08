@@ -26,19 +26,6 @@ As with other Minimum Information models, MIAPPE does not provide a complete and
 
 The heart of MIAPPE is a set of classes (represented by blue circles in Fig. 1 in Papoutsoglou et al. 2020, [Enabling reusability of plant phenomic datasets with MIAPPE 1.1](https://doi.org/10.1111/nph.16544)). Each class represents a set of identifiable objects or concepts that share a common definition. Practitioners should readily recognise examples of many of these classes in the data they collect. They should also be able to recognise when two or more examples should be considered to be references to the “same” thing. Each distinct instance of each of these classes is something which we can describe and to which we can attach an identifier as a label so we can refer to it and retrieve the appropriate description.  Instances of these classes can be linked using standard relationships represented by MIAPPE properties. Indeed, relationship properties are an important part of the metadata that describes each instance. For example, the Observation Units for a Study are normally plants each of which has a genotype identified as its Biological Material. 
 
-The APPN team developed [a set of implementation questions](MIAPPE_Hierarchy_v.0.3.docx) around use of MIAPPE to represent FAIR and reusable data assets. Most of these are now addressed through use of SOSA and PROV-O as more formal foundations. In particular, APPN plans to address issues in MIAPPE as follows:
-
-1. Each `Study` will comprise a set of `Assay`s - each `Assay` will be an instance of one of the four following subclasses:
-    1. `Observation` (subclass of `sosa:Observation`) - an event that delivers values (image(s) or measurement(s)) for an `ObservedVariable` derived directly from an `ObservationUnit` by a `Sensor` or a `Person` acting as the `Observer` (subclass of `sosa:Sensor`).
-    2. `Transformation (subclass of `sosa:Observation) - an event that delivers values for an `ObservedVariable` derived from earlier `ObservedVariable` values by a `Software` or a `Person` acting as the `Transformer` (subclass of `sosa:Sensor`).
-    3. `Sampling` (subclass of `sosa:Sampling) - an event that derives a new `ObservationUnit` as a `Sample` from an existing `ObservationUnit` by a `Sampler` or a `Person` acting as a `Sampler`.
-    4. `Control` (subclass of `sosa:Actuation) - an event that changes the value of a `ControlledVariable` for an `ObservationUnit` by means of an `Actuator`, a `Person` or a `Software` acting as a `Controller` (subclass of `sosa:Actuator`).
-2. Images will be modeled as complex values for an associated `ObservedVariable`.
-3. `GrowthFacility` is a subclass of `ObservationUnit`, meaning that environmental measurements will normally be associated with a `GrowthFacility` as the relevant `ObservationUnit`. Growth facilities will include any level of environmental context at which observations are gathered. This may include pots, trays, rhizoboxes, plots, etc. as well as glasshouses, cabinets, fields, etc.
-4. The MIAPPE ObservationUnitHierarchy will be made concrete by indicating a hierarchy of contexts for each `ObservationUnit`. Any `ObservationUnit` (including a `GrowthFacility` and a `Sample`) may be associated via an `inContextOf` property with a more encompassing biological or environmental `ObservationUnit` from which it inherits associated `ObservedVariable` values. For example, a leaf-clip `Sample` could be in the context of a leaf `ObservationUnit` that is itself in the context of a plant `ObservationUnit` that is in the context of a pot `GrowthFacility` in the context of a growth-chamber `GrowthFacility`.
-5. Most MIAPPE Factor Values, Environmental Parameters and Events should be modeled as `Control`s that set `ControlledVariables` for an `ObservationUnit` for the subsequent phase of the `Study`. This applies to anything quantifiable. A `ControlledVariable` will be associated with a `Method` (via the `Control` object), a `Trait` and a `Scale` just as each `ObservedVariable` has these associations. This will simplify integration of observed and controlled values in each `Study`.
-6. Since each `Assay` (of any of the four subclasses) can be associated with `startTime` and `endTime` values, it is possible to sequence all associated `ObservedVariable` and `ControlledVariable` values for analysis and to list the `Assay`s as a full account of the `Study` methods.
-
 ## Other ontologies
 
 MIAPPE (and PPEO) lack several classes that are necessary for documenting a plant phenotyping study. The following ontologies will be used to provide these classes in forms that are expected to be widely reusable. In many cases, multiple ontologies offer different classes for the same or closely similar concepts. In such cases, APPN will seek to model metadata to assert multiple class relationships via derived classes.
@@ -54,6 +41,38 @@ MIAPPE (and PPEO) lack several classes that are necessary for documenting a plan
 RO-Crate is a general packaging model for data assets. It relies on JSON-LD metadata to document and describe these assets, with schema.org classes as the core of its class model. 
 
 APPN is adopted RO-Crate as its metadata serialisation format and will build on the schema.org class hierarchy to represent the data classes required to represent MIAPPE and other elements not properly addressed in MIAPPE.
+
+## Combining ontologies
+
+The APPN team developed [a set of implementation questions](MIAPPE_Hierarchy_v.0.3.docx) around use of MIAPPE to represent FAIR and reusable data assets. Most of these are now addressed through use of SOSA and PROV-O as more formal foundations. In particular, APPN plans to address issues in MIAPPE as follows:
+
+1. Each `Study` will comprise a set of `Assay`s - each `Assay` will be an instance of one of the four following subclasses:
+    1. `Observation` (subclass of `sosa:Observation`) - an event that delivers values (image(s) or measurement(s)) for an `ObservedVariable` derived directly from an `ObservationUnit` by a `Sensor` or a `Person` acting as the `Observer` (subclass of `sosa:Sensor`).
+    2. `Transformation` (subclass of `sosa:Observation) - an event that delivers values for an `ObservedVariable` derived from earlier `ObservedVariable` values by a `Software` or a `Person` acting as the `Transformer` (subclass of `sosa:Sensor`).
+    3. `Sampling` (subclass of `sosa:Sampling) - an event that derives a new `ObservationUnit` as a `Sample` from an existing `ObservationUnit` by a `Sampler` or a `Person` acting as a `Sampler`.
+    4. `Control` (subclass of `sosa:Actuation) - an event that changes the value of a `ControlledVariable` for an `ObservationUnit` by means of an `Actuator`, a `Person` or a `Software` acting as a `Controller` (subclass of `sosa:Actuator`).
+2. Images will be modeled as complex values for an associated `ObservedVariable`.
+3. `GrowthFacility` is a subclass of `ObservationUnit`, meaning that environmental measurements will normally be associated with a `GrowthFacility` as the relevant `ObservationUnit`. Growth facilities will include any level of environmental context at which observations are gathered. This may include pots, trays, rhizoboxes, plots, etc. as well as glasshouses, cabinets, fields, etc.
+4. The MIAPPE ObservationUnitHierarchy will be made concrete by indicating a hierarchy of contexts for each `ObservationUnit`. Any `ObservationUnit` (including a `GrowthFacility` and a `Sample`) may be associated via an `inContextOf` property with a more encompassing biological or environmental `ObservationUnit` from which it inherits associated `ObservedVariable` values. For example, a leaf-clip `Sample` could be in the context of a leaf `ObservationUnit` that is itself in the context of a plant `ObservationUnit` that is in the context of a pot `GrowthFacility` in the context of a growth-chamber `GrowthFacility`.
+5. Most MIAPPE Factor Values, Environmental Parameters and Events should be modeled as `Control`s that set `ControlledVariables` for an `ObservationUnit` for the subsequent phase of the `Study`. This applies to anything quantifiable. A `ControlledVariable` will be associated with a `Method` (via the `Control` object), a `Trait` and a `Scale` just as each `ObservedVariable` has these associations. This will simplify integration of observed and controlled values in each `Study`.
+6. Since each `Assay` (of any of the four subclasses) can be associated with `startTime` and `endTime` values, it is possible to sequence all associated `ObservedVariable` and `ControlledVariable` values for analysis and to list the `Assay`s as a full account of the `Study` methods.
+
+See the [APPN Schema](https://github.com/aus-plant-phenomics-network/appn-schema/tree/main) repository for relevant UML diagrams. In these diagrams:
+* There are five classes that represent different categories of agents responsible for Assays:
+    * Person - a human project member who may observe, modify or sample the objects under study. In SOSA terms, a Sensor, Sampler or Actuator.
+    * Sensor - an electronic or mechanical system that may observe some property of interest. In SOSA terms, a Sensor. These are also Systems that can be mounted on a Platform.
+    * Software - programmatic components that may derive new properties or modify the environment for the objects. In SOSA terms, a Sensor, Sampler or Actuator.
+    * Actuator - an electronic or mechanical system that modifies the environment. In SOSA terms, an Actuator. These are also Systems that can be mounted on a Platform.
+    * ExternalEvent - something unplanned that may change the state of the system. In SOSA terms a kind of Actuator.
+* The model treats everything that is a noteworthy action or event within a Study as an Assay. The most awkward part of this is the handling of MIAPPE ExternalEvents as Assays, but the logic works and the naming seems reasonable. There are four kinds of Assay:
+    * Observation - an Observer (Person or Sensor) records properties (including compound forms like images).
+    * Transformation - a Transformer (Person or Software) processes some digital assets to produce new digital assets (properties, images, etc.). Note that some of these Transformations could be considered to be digital Samplings, but I think we can keep it cleaner by modeling all of these as Transformations. Under the covers, a Transformation will be modeled as a kind of SOSA Observation.
+    * Sampling - a Sampler (Person, but there could be others, in which case we may have Sampler as a sixth "Agent" for electronic or mechanical sampling devices) samples some material to produce a Sample (which is a new ObservationUnit).
+    * Control - a Controller (Person, Software, Actuator or ExternalEvent) makes some kind of change in the system. It would be possible to model Event as a fifth type of Assay, but there is currently no good reason to separate it.
+
+This gives us Control/Controller/ControlledVariable terminology, with actuation only explicit in the name for the subset of Controllers that are mechanical or electronic Actuators.
+
+Under the covers, Observer and Transformer are sosa:Sensors, Controllers are sosa:Actuators and Samplers are sosa:Samplers.
 
 ## Documents
 
