@@ -11,4 +11,4 @@ The first two components define the class model supported for APPN data. The nex
 
 ### ARCP identifiers
 
-LDACA is using ARCP identifiers for objects inside a given RO-Crate. This provides mechanisms for lookup both within and between packages. See: https://arxiv.org/pdf/1809.06935
+LDACA is using ARCP identifiers for objects inside a given RO-Crate. This provides mechanisms for lookup both within and between packages. See: https://arxiv.org/pdf/1809.06935 (paper), https://datatracker.ietf.org/doc/html/draft-soilandreyes-arcp-03 (draft specification) and https://pypi.org/project/arcp/ (Python package).
