@@ -29,3 +29,19 @@ Despite these restrictions, APPN will seek to apply the FAIR principles and data
 APPN aims to support rich interoperability and integration across all data from all APPN studies and with plant phenotyping data collected elsewhere and data from other earth science and life science domains that overlap with crop science. 
 
 This is achieved by a set of consistent approaches to deliver [linked data](Linked-data).
+
+## Digital Object Identifiers
+
+APPN will use DOIs at the dataset level. Here are some notes on viewing/accessing DOI records and their underlying metadata.
+
+Access resource
+https://doi.org/10.26197/ala.1a721c5f-577b-4e90-b00d-27e9e7cbc3f6
+
+View DOI record without resolution
+https://doi.org/10.26197/ala.1a721c5f-577b-4e90-b00d-27e9e7cbc3f6?noredirect
+
+Get DOI record as JSON
+https://doi.org/api/handles/10.26197/ala.1a721c5f-577b-4e90-b00d-27e9e7cbc3f6
+
+Get DataCite metadata for DOI
+https://api.datacite.org/dois/10.26197/ala.1a721c5f-577b-4e90-b00d-27e9e7cbc3f6
