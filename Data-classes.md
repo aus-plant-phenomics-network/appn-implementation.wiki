@@ -1,3 +1,33 @@
+## Classes
+APPN will define all classes other than foundational schema.org and RO-Crate classes (i.e. File, Dataset, Organization and Person) within an APPN namespace, https://schema.plantphenomics.org.au/ (abbreviated as appn:), even though most of those will then be documented as subclasses of PPEO or SOSA classes.
+
+The minimal subset of classes for early implementation is:
+
+* Dataset
+* File
+* Organization
+* Person
+* appn:Study
+* appn:ObservationUnit
+* appn:ObservedVariable
+* appn:Trait
+* appn:Scale
+* appn:Method
+* appn:Sensor
+* appn:Platform
+* appn:GrowthFacility
+
+The following classes will also be needed:
+
+* appn:BiologicalMaterial
+* appn:Deployment
+* appn:SoftwareApplication
+* appn:ControlledVariable
+
+
+# Legacy content
+The remainder of this page requires revision and integration with the sections above.
+
 See the pages for each class for definitions, interrelationships and APPN publication strategies for associated instance data.
 
 ## schema.org base classes
