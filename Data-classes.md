@@ -10,6 +10,7 @@ The minimal subset of classes for early implementation is:
 * appn:Study
 * appn:ObservationUnit
 * appn:ObservedVariable
+* appn:Observation
 * appn:Trait
 * appn:Scale
 * appn:Method
@@ -22,7 +23,13 @@ The following classes will also be needed:
 * appn:BiologicalMaterial
 * appn:Deployment
 * appn:SoftwareApplication
+* appn:Result
+* appn:Control
 * appn:ControlledVariable
+* appn:Sampling
+* appn:Sample
+* appn:Transformation
+* appn:Investigation
 
 
 # Legacy content
