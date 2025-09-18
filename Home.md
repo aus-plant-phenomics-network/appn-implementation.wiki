@@ -16,5 +16,19 @@ This wiki brings together documentation on the following topics:
 
 Content is partial and evolving. These materials will be updated as standards are established, solutions are defined, and software is developed.
 
+### New structure
+
+1. Sensing -> Spreadsheet ==> Sensing -> FAIR -> Spreadsheet (Introduce data engineering model)
+1. Classes - Why class-centric?
+1. Instances - Identified example of class with useful properties
+1. Serialisation - very flexible
+1. Types of instance: external, vocabulary, in-dataset
+1. Delivering vocabulary instances
+1. JSON-LD for in-dataset instances
+1. Fully compatible with other representations (relational, triple, ...)
+1. Hide complexity from users - spreadsheets and metadata in ==> internal model ==> landing page and spreadsheets out
+1. Support integration, meta-analysis, cross-domain linkage, etc.
+1. Overview of classes
+
 ### History
 - 2022-06-03 - Migrated initial contents from Word document
