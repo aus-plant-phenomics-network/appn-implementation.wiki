@@ -1,52 +1,61 @@
 ## Classes
 APPN will define all classes other than foundational schema.org and RO-Crate classes (i.e. File, Dataset, Organization and Person) within an APPN namespace, https://schema.plantphenomics.org.au/ (abbreviated as appn:), even though most of those will then be documented as subclasses of PPEO or SOSA classes.
 
-The minimal subset of classes and properties for early implementation is as follows (italicised names are less securely defined than others). Unless otherwise specified, all classes and properties will have URIs under https://schema.plantphenomics.org.au/ (e.g. https://schema.plantphenomics.org.au/Study and https://schema.plantphenomics.org.au/hasPart), but the class and property names can be used without qualification in contexts where there is no ambiguity (e.g. spreadsheets of class instances for vocabulary generation, helper functions for RO-Crate generation).
+The minimal subset of classes and properties for early implementation is as follows (italicised names are less securely defined than others).
 
-* Dataset (http://schema.org/Dataset) - instances may be local parts of the RO-Crate or external resources referenced by DOI
-   * @id: DOI | URI | string
-   * hasPart (http://schema.org/hasPart): File
+Unless otherwise specified, all classes and properties will have URIs under https://schema.plantphenomics.org.au/ (e.g. https://schema.plantphenomics.org.au/Study and https://schema.plantphenomics.org.au/hasPart), but the class and property names can be used without qualification in contexts where there is no ambiguity (e.g. spreadsheets of class instances for vocabulary generation, helper functions for RO-Crate generation). The schema prefix identified terms from the schema.org namespace, sosa from the SOSA namespace and rdfs from the RDFS namespace.
+
+Unless specified, @id is any URI.
+
+* schema:Dataset - instances may be local parts of the RO-Crate or external resources referenced by DOI
+   * @id: DOI | URI
+   * schema:hasPart: Dataset | File
    * other standard RO-Crate/schema.org properties (see: https://www.researchobject.org/ro-crate/profiles.html)
-* File (http://schema.org/MediaObject) - File is an RO-Crate alias for MeidaObject
-   * @id: DOI | URI | string
+* File (schema:MediaObject) - File is an RO-Crate alias for MeidaObject
+   * @id: DOI | URI
    * other standard RO-Crate/schema.org properties
    * containsInstances: rdfs:Class - intended as an easy way to specify that each record in a tabular file contains properties for a single instance of a given class
-* Organization (http://schema.org/Organization)
-   * @id ROR | URI | string
+* schema:Organization
+   * @id ROR | URI
    * other standard RO-Crate/schema.org properties
-* Person (http://schema.org/Person)
-   * @id: ORCID | URI | string
+* schema:Person
+   * @id: ORCID | URI
    * other standard RO-Crate/schema.org properties
 * Investigation - APPN specialisation of ISA/MIAPPE/PPEO Investigation
-   * @id: RAiD | URI | string
+   * @id: RAiD | URI
 * Study - APPN specialisation of ISA/MIAPPE/PPEO Study 
-   * @id: RAiD | URI | string
+   * @id: RAiD | URI
    * partOf : Investigation - link from Study side because Investigation may pre-exist a Study and be defined externally
    * hasPart: Observation | Control | Sample | Transformation - range is any APPN Assay class
-* appn:ObservationUnit
+* ObservationUnit - APPN specialisation of MIAPPE/PPEO ObservationUnit and sosa:FeatureOfInterest
    * _?hasMaterial?_: appn:BiologicalMaterial
    * _?inContextOf?_: appn:ObservationUnit
-* appn:ObservedVariable
+* ObservedVariable - APPN specialisation of MIAPPE/PPEO ObservedVariable and sosa:Property (see https://w3c.github.io/sdw-sosa-ssn/ssn/#ModelPropertyDefinition)
    * _?representsTrait?_: appn:Trait
    * _?usesScale?_: appn:Scale
-* Observation - APPN specialisation of SOSA Observation and ISA Assay
+* Observation - APPN specialisation of sosa:Observation and ISA Assay
    * startTime: datetime
    * endTime: datetime
-   * observes: appn:ObservedVariable
-   * isForObservationUnit: appn:ObservationUnit
-   * madeByObserver: Person, appn:Sensor (the primary sensing Observer - we may want a separate property for the person carrying out the Assay where this is not the Observer)
-   * usesMethod: Method
+   * observes: ObservedVariable
+   * isForObservationUnit: ObservationUnit
+   * madeByObserver: Person | Sensor (the primary sensing Observer - we may want a separate property for the person carrying out the Assay where this is not the Observer)
+   * usesMethod: Method - APPN specialisation of sosa:usedMethod and PPEO hasMethod
 * Trait - APPN specialisation of MIAPPE Trait
    * narrower: ontology term URI (need to put some work into this relationship - SKOS, RDFS?)
 * Scale - APPN specialisation of MIAPPE Scale
    * narrower: ontology term URI (need to put some work into this relationship - SKOS, RDFS?)
-* Method - APPN specialisation of MIAPPE Method and SOSA Procedure
+* Method - APPN specialisation of MIAPPE Method and sosa:Procedure (and perhaps schema:HowTo, which provides a model for step-by-step documentation)
    * _?documentedIn?_: URL for resource documenting method
-* Sensor - APPN specialisation of SOSA Sensor
-* Platform - APPN specialisation of SOSA Platform
-* GrowthFacility - APPN specialisation of MIAPPE GrowthFacility
-   * _?facilityType?_: ontology term URI (need to put some work into this - should we have subclasses or types)
-   * _?wkt?_: string (need a way to express spatial location and shape at least for field sites)
+* Sensor - APPN specialisation of sosa:Sensor and schema.org IndividualProduct
+   * schema:model: string
+   * schema:serialNumber: string
+* Platform - APPN specialisation of sosa:Platform
+   * schema:model: string
+   * schema:serialNumber: string
+* GrowthFacility - APPN specialisation of MIAPPE GrowthFacility and schema.org IndividualProduct (to support model and serialNumber values for cabinets, etc.)
+   * growthFacilityType: GrowthFacilityType - APPN class - see below
+   * wktString: string - flexible representation of shape, bounding box or coordinates (need a way to express spatial location and shape at least for field sites)
+* GrowthFacilityType - APPN class for vocabulary of growth facility types (enumeration with labels and descriptions, plus mappings to Crop Research Ontology [to support MIAPPE expectations](https://github.com/aus-plant-phenomics-network/appn-implementation/issues/74))
 
 The following classes will also be needed and some may be required sooner:
 
