@@ -42,6 +42,8 @@ RO-Crate is a general packaging model for data assets. It relies on JSON-LD meta
 
 APPN is adopted RO-Crate as its metadata serialisation format and will build on the schema.org class hierarchy to represent the data classes required to represent MIAPPE and other elements not properly addressed in MIAPPE.
 
+Note the guidance on schema.org usage from Science on Schema.org: https://github.com/ESIPFed/science-on-schema.org/blob/main/guides/Dataset.md.
+
 ## Combining ontologies
 
 The APPN team developed [a set of implementation questions](MIAPPE_Hierarchy_v.0.3.docx) around use of MIAPPE to represent FAIR and reusable data assets. Most of these are now addressed through use of SOSA and PROV-O as more formal foundations. In particular, APPN plans to address issues in MIAPPE as follows:
