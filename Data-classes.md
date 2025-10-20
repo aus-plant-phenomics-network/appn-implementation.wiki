@@ -5,19 +5,19 @@ The minimal subset of classes and properties for early implementation is as foll
 
 Unless otherwise specified, all classes and properties will have URIs under https://schema.plantphenomics.org.au/ (e.g. https://schema.plantphenomics.org.au/Study and https://schema.plantphenomics.org.au/hasPart), but the class and property names can be used without qualification in contexts where there is no ambiguity (e.g. spreadsheets of class instances for vocabulary generation, helper functions for RO-Crate generation). The schema prefix identified terms from the schema.org namespace, sosa from the SOSA namespace and rdfs from the RDFS namespace.
 
-Unless specified, @id is any URI.
+Unless specified, @id is any URI. All classes inherit from schema:Thing and allow for name, description, alternateName and url properties.
 
 * schema:Dataset - instances may be local parts of the RO-Crate or external resources referenced by DOI
    * @id: DOI | URI
    * schema:hasPart: Dataset | File
    * other standard RO-Crate/schema.org properties (see: https://www.researchobject.org/ro-crate/profiles.html)
-* File (schema:MediaObject) - File is an RO-Crate alias for MeidaObject
+* File (schema:MediaObject) - File is an RO-Crate alias for MediaObject
    * @id: DOI | URI
-   * other standard RO-Crate/schema.org properties
+   * other standard schema:MediaObject properties
    * containsInstances: rdfs:Class - intended as an easy way to specify that each record in a tabular file contains properties for a single instance of a given class
 * schema:Organization
    * @id ROR | URI
-   * other standard RO-Crate/schema.org properties
+   * other standard schema:Organization properties
 * schema:Person
    * @id: ORCID | URI
    * other standard RO-Crate/schema.org properties
