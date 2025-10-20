@@ -10,17 +10,17 @@ Unless specified, @id is any URI. All classes inherit from schema:Thing and allo
 * schema:Dataset - instances may be local parts of the RO-Crate or external resources referenced by DOI
    * @id: DOI | URI
    * schema:hasPart: Dataset | File
-   * other standard RO-Crate/schema.org properties (see: https://www.researchobject.org/ro-crate/profiles.html)
-* File (schema:MediaObject) - File is an RO-Crate alias for MediaObject
+   * other standard [schema:Dataset](https://schema.org/Dataset) properties
+* File (schema:MediaObject) - File is an RO-Crate alias for schemaMediaObject
    * @id: DOI | URI
-   * other standard schema:MediaObject properties
+   * other standard [schema:MediaObject](https://schema.org/MediaObject) properties
    * containsInstances: rdfs:Class - intended as an easy way to specify that each record in a tabular file contains properties for a single instance of a given class
 * schema:Organization
    * @id ROR | URI
-   * other standard schema:Organization properties
+   * other standard [schema:Organization](https://schema.org/Organization) properties
 * schema:Person
    * @id: ORCID | URI
-   * other standard RO-Crate/schema.org properties
+   * other standard [schema:Person](https://schema.org/Person) properties
 * Investigation - APPN specialisation of ISA/MIAPPE/PPEO Investigation
    * @id: RAiD | URI
 * Study - APPN specialisation of ISA/MIAPPE/PPEO Study 
