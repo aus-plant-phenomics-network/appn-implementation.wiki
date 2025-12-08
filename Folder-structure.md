@@ -1,5 +1,43 @@
 APPN will follow consistent practices to ensure that users and tools can distinguish reliably between primary/raw data assets that represent the measurements actually collected in a study, the final trait-related data products derived from these to support the needs of users, and any intermediate products that are included for completeness.
 
+---
+#### Update of folder structure standards as being agreed upon with Nodes
+## Updated folder structures
+Through coordination between UQ and USyd, a folder structure that follows the T0... T2 based structure has been agreed upon and can be derived from tool available from the nodes:
+
+[https://github.com/ArdenB/APPN_GenricFileStorage](https://github.com/ArdenB/APPN_GenricFileStorage/tree/main)
+and
+[https://github.com/APPN-UQ/ProjectManageAPP](https://github.com/APPN-UQ/ProjectManageAPP) (This resource may require requesting access from the UQ node - Dr Daniel Smith or Xiaolong Chen)
+
+The above repository gives a description of the folder structure to be used as follows 
+```txt
+node
+   YYYY_ProjectDesc{_internal/external}{_Researcher}{_org} 
+		Site{_source}
+			SensorPlatform
+				YYYYMMDD 
+					runXX
+						T0_raw
+						T1_proc
+						T2_traits
+			Documents
+			code
+		Documents
+		code
+	Documents
+	code
+```
+
+Multiple upper levels support a `Documents` and `code` directory, which are used for relevant information about that level.
+For example, the `Site` level would store shape files (coordinates of plot perimeters) for the plots at that site. The `Site` name itself can be extended to provide specific folders that are specific to a season and year, as the plots my well be rotated from season to season, and thus the shape files will be different, which will be found in the corresponding `Documents` directories.
+
+e.g.
+```
+TBC (jcbowden-appn)
+```
+ #### End of updated section
+---
+
 The basic model involves labeling data subfolders according to the following convention:
 
 ## T0 folders
