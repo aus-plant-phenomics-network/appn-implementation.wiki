@@ -30,7 +30,7 @@ node
 ```
 
 Multiple upper levels support a `Documents` and `code` directory, which are used for relevant information about that level.
-For example, the `Site` level would store shape files (coordinates of plot perimeters) for the plots at that site. The `Site` name itself can be extended to provide specific folders that are specific to a season and year, as the plots my well be rotated from season to season, and thus the shape files will be different, which will be found in the corresponding `Documents` directories.
+For example, the `Site` level would store shape files (coordinates of plot perimeters) for the plots at that site. The `Site` name itself can be extended to provide specific folders that are specific to a season and year, as plots can be rotated/moved from season to season, and thus the shape files will be different and thus will be described in the corresponding `Documents` directories.
 
 e.g.
 ```
