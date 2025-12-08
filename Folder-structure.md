@@ -5,10 +5,11 @@ APPN will follow consistent practices to ensure that users and tools can disting
 ## Updated folder structures
 Through coordination between UQ and USyd, a folder structure that follows the T0... T2 based structure has been agreed upon and can be derived from tool available from the nodes:
 
-[https://github.com/ArdenB/APPN_GenricFileStorage](https://github.com/ArdenB/APPN_GenricFileStorage/tree/main)
-and
-[https://github.com/APPN-UQ/ProjectManageAPP](https://github.com/APPN-UQ/ProjectManageAPP) (This resource may require requesting access from the UQ node - Dr Daniel Smith or Xiaolong Chen)
-
+[https://github.com/ArdenB/APPN_GenricFileStorage](https://github.com/ArdenB/APPN_GenricFileStorage/tree/main)  
+and  
+[https://github.com/APPN-UQ/ProjectManageAPP](https://github.com/APPN-UQ/ProjectManageAPP)  
+ (This resource may require requesting access from the UQ node - Dr Daniel Smith or Xiaolong Chen)  
+  
 The above repository gives a description of the folder structure to be used as follows 
 ```txt
 node
