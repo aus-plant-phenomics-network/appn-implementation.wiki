@@ -19,6 +19,9 @@ node
 				YYYYMMDD 
 					runXX
 						T0_raw
+						    SensorA
+						    SensorB
+						    ...
 						T1_proc
 						T2_traits
 			Documents
