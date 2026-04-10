@@ -12,6 +12,7 @@ This wiki brings together documentation on the following topics:
 1. [[Data classes]]
 1. [[Data and metadata standards]]
 1. [[Data collection and packaging pipelines]]
+1. [[Vocabularies]]
 1. [[Software ecosystem]]
 1. [[Data samples]]
 
